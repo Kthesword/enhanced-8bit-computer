@@ -1,0 +1,8 @@
+# Logisim backup files
+*.circ.bak
+*.circ~
+*.autosave
+
+# OS files
+.DS_Store
+Thumbs.db
